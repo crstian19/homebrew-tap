@@ -1,6 +1,6 @@
 cask "herakleo" do
-  version "0.5.0"
-  sha256 "9bad105a6e17d1093c9303e60803e6c24c8340e3b3ad04150271d1042ca1263a"
+  version "0.6.0"
+  sha256 "266d23ad19bbede7129d8d6e8a74ec849ba7760686b8537ecfd944c4e84b6cbb"
 
   url "https://github.com/crstian19/herakleo/releases/download/v#{version}/herakleo-#{version}-macos-universal.dmg"
   name "Herakleo"
